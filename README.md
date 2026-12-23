@@ -1,4 +1,9 @@
-[![Contribute in the browser](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/FahimFBA/FahimFBA)
+<a href="https://trendshift.io/developers/1193?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-1193" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/developers/1193?theme=dark"/>
+    <img src="https://trendshift.io/api/badge/developers/1193" alt="FahimFBA | Trendshift" width="250" height="55"/>
+  </picture>
+</a>
 
 # Hello, everyone! <img src="./img/wave.gif" width="35px" height= "35px">
 
